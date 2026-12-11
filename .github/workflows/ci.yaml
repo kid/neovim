@@ -26,7 +26,7 @@ jobs:
 
       - name: Install Nix
         if: matrix.runner != 'neovim'
-        uses: DeterminateSystems/nix-installer-action@2559b44fed7d4fc978e8dd0e379661afb8b73590 # main
+        uses: DeterminateSystems/nix-installer-action@c8249a3f7a40404c74628cf4686960563414c544 # main
 
       - if: matrix.runner != 'neovim'
         uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d # v18.0.0
